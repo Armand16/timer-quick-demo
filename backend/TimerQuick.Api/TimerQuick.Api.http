@@ -1,0 +1,6 @@
+@TimerQuick.Api_HostAddress = http://localhost:5183
+
+GET {{TimerQuick.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

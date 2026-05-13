@@ -1,0 +1,13 @@
+# Copia este archivo como terraform.tfvars y rellena los valores.
+# NUNCA subas terraform.tfvars al repositorio.
+
+base_name   = "timerquick"
+environment = "dev"
+location    = "westeurope"
+
+# Credenciales SQL (mín. 8 chars, may/min/núm/símbolo según política Azure SQL)
+sql_admin_login    = "tqadmin"
+sql_admin_password = "ChangeMe!SuperSecret123"
+
+# Clave para firmar JWT (mínimo 32 caracteres)
+jwt_key = "cambia-esta-clave-por-una-de-al-menos-32-caracteres"
